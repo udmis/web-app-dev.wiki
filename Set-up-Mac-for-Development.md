@@ -16,10 +16,11 @@ Caching your GitHub password in Git: https://help.github.com/articles/caching-yo
 
 ### Setup python and pip
 Mac: python 2.7.10 comes with Mac Sierra: try `$ python`
-Windows: download and install from https://www.python.org/downloads/windows/
+Windows: download and install from https://www.python.org/downloads/windows/, make sure to include the following option during the installation:
+![screenshot 2017-11-02 11 40 49](https://user-images.githubusercontent.com/595772/32336827-bf1b9174-bfc6-11e7-89d3-bc2dd8533b10.png)
 
 Mac: install pip: `$ sudo easy_install pip`
-Windows: follow instructions at https://pip.pypa.io/en/stable/installing/
+Windows: pip should already be installed above
 
 ### Setup virtual environment
 it's a good idea to create isolated Python environments using virtualenv (https://virtualenv.pypa.io/en/stable/)
