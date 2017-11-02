@@ -16,7 +16,9 @@ Caching your GitHub password in Git: https://help.github.com/articles/caching-yo
 
 ### Setup python and pip
 python 2.7.10 comes with Mac Sierra: try `$ python`
+
 install pip: `$ sudo easy_install pip`
+
 install python 3 if needed: `$ brew install python3`, test with: `$ python3`
 
 Note that `pip` is for Python 2.7 and `pip3` is for Python 3. These two package managers don’t share their site-package directory. If you want a python package for both pythons, you need to install it twice. Once via pip for Python 2.7 and once via pip3 for python 3.3.
@@ -52,5 +54,3 @@ http://dev.mysql.com/downloads/mysql/
 - Install MySQL using DMG file: http://www.jianshu.com/p/fd3aae701db9 - **MAKE SURE YOU REMEMBER THE INITIAL PASSWORD!!** you need to add mysql to bash: double check that /usr/local/mysql/bin has mysql, then run `vim ~/.bash_profile` add the following line to the file: `PATH=$PATH:/usr/local/mysql/bin`, then `source ~/.bash_profile`, now you can `mysql -uroot -p` and then `You must reset your password using ALTER USER statement before executing this statement` then use `mysqladmin -u root -p password root` to set the password to "root"
 - MySQL is added to System Preferences - you can use that to start MySQL automatically
 - Install MySQL Workbench
-
-***
