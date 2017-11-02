@@ -15,13 +15,11 @@ $ git config --global user.email "harryjwang@gmail.com"
 Caching your GitHub password in Git: https://help.github.com/articles/caching-your-github-password-in-git/
 
 ### Setup python and pip
-python 2.7.10 comes with Mac Sierra: try `$ python`
+Mac: python 2.7.10 comes with Mac Sierra: try `$ python`
+Windows: download and install from https://www.python.org/downloads/windows/
 
-install pip: `$ sudo easy_install pip`
-
-install python 3 if needed: `$ brew install python3`, test with: `$ python3`
-
-Note that `pip` is for Python 2.7 and `pip3` is for Python 3. These two package managers don’t share their site-package directory. If you want a python package for both pythons, you need to install it twice. Once via pip for Python 2.7 and once via pip3 for python 3.3.
+Mac: install pip: `$ sudo easy_install pip`
+Windows: follow instructions at https://pip.pypa.io/en/stable/installing/
 
 ### Setup virtual environment
 it's a good idea to create isolated Python environments using virtualenv (https://virtualenv.pypa.io/en/stable/)
@@ -33,8 +31,6 @@ To create a virtual environment:
 - generate a venv folder for the virtual environment: `$ virtualenv venv`
 - activate the environment:`$ source venv/bin/activate`
 - install packages only in the newly created environment (if a requirement file is used): `$ pip install -r requirements.txt`
-
-To create a python 3 virtual environment: `$ virtualenv -p python3 venv`
 
 ### Setup Atom
 https://atom.io
