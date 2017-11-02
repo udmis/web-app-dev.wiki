@@ -1,4 +1,4 @@
-This is how I set up Mac for development and data analysis.
+This is how I set up Mac for development and data analysis (with some links to Windows instructions).
 
 ### Install homebrew
 http://brew.sh
