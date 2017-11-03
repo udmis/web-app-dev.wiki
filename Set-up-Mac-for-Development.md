@@ -28,6 +28,8 @@ Windows: pip should already be installed above
 ### Setup virtual environment
 it's a good idea to create isolated Python environments using virtualenv (https://virtualenv.pypa.io/en/stable/)
 
+Mac:
+
 `$ sudo pip install virtualenv`
 
 To create a virtual environment:
@@ -35,6 +37,19 @@ To create a virtual environment:
 - generate a venv folder for the virtual environment: `$ virtualenv venv`
 - activate the environment:`$ source venv/bin/activate`
 - install packages only in the newly created environment (if a requirement file is used): `$ pip install -r requirements.txt`
+- quit virtual environment: `$ deactivate`
+
+Windows:
+
+`$ pip install virtualenv`
+
+To create a virtual environment:
+- go to the folder of the project, such as /datamining
+- generate a venv folder for the virtual environment: `$ virtualenv venv`
+- activate the environment:`> venv\Scripts\activate`
+- install packages only in the newly created environment (if a requirement file is used): `$ pip install -r requirements.txt`
+- quit virtual environment: `$ deactivate`
+
 
 ### Setup Atom
 https://atom.io
